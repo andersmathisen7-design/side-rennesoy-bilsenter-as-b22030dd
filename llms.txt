@@ -1,0 +1,14 @@
+# Rennesøy Bilsenter AS
+
+- Bransje: Reparasjon og vedlikehold av motorvogner
+- Sted: Mosterøy
+- E-post: admin@rennesoy-bilsenter.no
+- Telefon: 51 72 46 40
+
+## Tjenester
+
+- Reparasjon og vedlikehold: Reparasjon når noe er galt, og vedlikehold som holder bilen i god stand.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
